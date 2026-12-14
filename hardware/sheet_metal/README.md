@@ -37,7 +37,7 @@ parts.csv   ref, part, file, qty, flat size, bends, operations
 
 ## Material
 
-**5052-H32 aluminium, 0.080 in (2.0 mm)** — the material and gauge the reference quotes were made in.
+**Stainless steel (304 series)** — the material the reference quotes were made in. Please see the CAD for part thicknesses.
 
 > **Check 1.03 before ordering.** In the full assembly
 > ([`../cad/`](../cad/)) the folded base upper (445 × 445 mm, ~62 mm flanges) has a volume that
